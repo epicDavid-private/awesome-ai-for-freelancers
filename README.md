@@ -20,6 +20,7 @@ A curated list of **AI tools for freelancers and solopreneurs**, organized by **
 
 Prospect research, lead qualification, competitor and market monitoring.
 
+- [Altworthy MCP](https://altworthy.com/agents) — Compare software vendors for a client by ownership, price and license, with dated sources. **Free tier:** 1,000 products returned per day per person or address, with no account or API key for lookups.
 - [CloudyBot](https://cloudybot.ai) — Hosted AI with a **cloud browser** and web search for visiting prospect sites, checking competitor pages, and structured research. **Free tier:** 30 AI tasks/mo, 10 browser-minutes/mo, 5 web searches/mo (no WhatsApp on free; see [pricing](https://cloudybot.ai/pricing)).
 - [Perplexity](https://www.perplexity.ai) — Answer engine with citations; useful for quick market and product research (free tier with limits on premium “Pro”-style searches).
 - [Prowl](https://prowlai.app) — Competitor intelligence with automated scans and reports; **free tier** includes monitoring a small number of competitors (verify current limits on site).
